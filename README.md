@@ -48,7 +48,3 @@ Sistema de estudio, práctica y construcción técnica montado en este repositor
 - Archivos con nombres explícitos y en minúsculas con guiones bajos.
 - Cada kata debe incluir contexto, intento, errores y aprendizaje.
 - Cada proyecto real debe tener al menos `README.md`, `docs/`, `src/` y `tests/`.
-
-## Material migrado
-
-Tus archivos iniciales quedaron reclasificados en `03_katas/cpp/` para separarlos del nivel raíz del repositorio.
