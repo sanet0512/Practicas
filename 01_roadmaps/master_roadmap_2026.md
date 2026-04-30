@@ -4,6 +4,10 @@
 
 Construir una base sólida en C++, Linux y backend de sistemas, con práctica constante y proyectos versionados.
 
+## Estructura detallada
+
+La versión operativa del plan quedó separada por meses en [roadmap_cpp_2026/README.md](/home/sanet/projects/Cpp/gpt/01_roadmaps/roadmap_cpp_2026/README.md).
+
 ## Fase 1. Fundamentos operativos
 
 - C++ básico: tipos, funciones, control de flujo, referencias, archivos.

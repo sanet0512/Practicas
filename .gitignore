@@ -24,3 +24,6 @@ Thumbs.db
 
 # Local Codex marker
 .codex
+
+# Private local notes, never push
+.private/
