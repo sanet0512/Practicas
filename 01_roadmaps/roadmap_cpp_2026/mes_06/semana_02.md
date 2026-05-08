@@ -10,5 +10,5 @@
 - `TEST`
 - `EXPECT_EQ`
 - `ASSERT_EQ`
-- separar logica de I/O
+- Voy a separar lógica de I/O
 - no meter todo en `main`

@@ -6,7 +6,7 @@
 
 ## Objetivo
 
-- Construir un servicio backend pequeno con persistencia y capas claras.
+- Voy a construir un servicio backend pequeño con persistencia y capas claras.
 
 ## Subdivision
 

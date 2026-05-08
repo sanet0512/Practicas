@@ -1,14 +1,14 @@
 # Kata 012 – Velocidad
 
 ## Contenido
-- Leer distancia y tiempo.
-- Dividir ambos valores para obtener la velocidad.
+- Voy a leer distancia y tiempo.
+- Voy a dividir ambos valores para obtener la velocidad.
 
 ## Checklist
-- Pedir la distancia recorrida.
-- Pedir el tiempo usado.
-- Calcular la velocidad.
-- Mostrar el resultado por consola.
+- Voy a pedir la distancia recorrida.
+- Voy a pedir el tiempo usado.
+- Voy a calcular la velocidad.
+- Voy a mostrar el resultado por consola.
 
 ## Archivos esperados
 - `README.md`
@@ -16,6 +16,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Usar `double` para no perder decimales.
-- Aclarar las unidades de distancia y tiempo.
-- Validar que el tiempo no sea cero.
+- Voy a usar `double` para no perder decimales.
+- Voy a aclarar las unidades de distancia y tiempo.
+- Voy a validar que el tiempo no sea cero.

@@ -7,7 +7,7 @@
 
 ## Subniveles
 
-- limpiar modulos
+- limpiar módulos
 - reducir acoplamiento
-- mejorar validacion
+- Voy a mejorar validación
 - reforzar errores

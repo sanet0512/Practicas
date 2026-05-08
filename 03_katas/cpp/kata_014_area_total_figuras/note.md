@@ -1,7 +1,7 @@
 # Notas
 
-Aqui junto dos formulas en un mismo ejercicio y luego hago una suma final.
+Aquí junto dos fórmulas en un mismo ejercicio y luego hago una suma final.
 
-Me sirve para practicar un programa un poco mas largo sin salir de operaciones basicas.
+Me sirve para practicar un programa un poco más largo sin salir de operaciones básicas.
 
-Como mejora, puedo ordenar mejor los nombres de variables para que se lean mas rapido.
+Como mejora, puedo ordenar mejor los nombres de variables para que se lean más rápido.

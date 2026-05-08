@@ -1,15 +1,15 @@
-# Kata 001 Input Validacion
+# Kata 001 Input Validación
 
 ## Objetivo
 
-Practicar lectura de texto con `std::getline`, validación de entrada vacía y salida clara.
+Voy a practicar lectura de texto con `std::getline`, validación de entrada vacía y salida clara.
 
 ## Checklist
 
-- Leer nombre completo.
-- Rechazar nombre vacío.
-- Leer tema de estudio.
-- Mostrar resumen final.
+- Voy a leer nombre completo.
+- Voy a rechazar nombre vacío.
+- Voy a leer tema de estudio.
+- Voy a mostrar resumen final.
 
 ## Archivos esperados
 

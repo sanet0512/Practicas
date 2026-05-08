@@ -1,15 +1,15 @@
 # Kata 019 – Distancia dos puntos
 
 ## Contenido
-- Leer dos coordenadas en el plano.
-- Aplicar la formula de distancia entre dos puntos.
+- Voy a leer dos coordenadas en el plano.
+- Voy a aplicar la fórmula de distancia entre dos puntos.
 
 ## Checklist
-- Pedir `x1` y `y1`.
-- Pedir `x2` y `y2`.
-- Restar las coordenadas correspondientes.
-- Elevar las diferencias al cuadrado.
-- Sacar la raiz cuadrada de la suma.
+- Voy a pedir `x1` y `y1`.
+- Voy a pedir `x2` y `y2`.
+- Voy a restar las coordenadas correspondientes.
+- Voy a elevar las diferencias al cuadrado.
+- Voy a sacar la raíz cuadrada de la suma.
 
 ## Archivos esperados
 - `README.md`
@@ -17,6 +17,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Corregir el texto de salida para que sea mas preciso.
-- Usar nombres de variables mas cortos o mas consistentes.
-- Validar que la entrada sea numerica.
+- Voy a corregir el texto de salida para que sea más preciso.
+- Voy a usar nombres de variables más cortos o más consistentes.
+- Voy a validar que la entrada sea numérica.

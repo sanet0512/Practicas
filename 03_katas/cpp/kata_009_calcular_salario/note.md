@@ -1,7 +1,7 @@
 # Notas
 
-Aqui la cuenta es directa: pago por hora por horas trabajadas.
+Aquí la cuenta es directa: pago por hora por horas trabajadas.
 
 Use `double` para el valor por hora porque puede llevar decimales.
 
-Si quisiera cubrir mas casos, tambien podria dejar las horas como `double`.
+Si quisiera cubrir más casos, también podría dejar las horas como `double`.

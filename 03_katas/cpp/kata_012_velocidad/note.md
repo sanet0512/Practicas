@@ -1,7 +1,7 @@
 # Notas
 
-La formula es sencilla: velocidad igual a distancia dividida entre tiempo.
+La fórmula es sencilla: velocidad igual a distancia dividida entre tiempo.
 
-Ahora mismo el programa usa `int`, asi que si la division no es exacta se pierde la parte decimal.
+Ahora mismo el programa usa `int`, así que si la división no es exacta se pierde la parte decimal.
 
-La mejora mas clara aqui es cambiar las variables a `double`.
+La mejora más clara aquí es cambiar las variables a `double`.

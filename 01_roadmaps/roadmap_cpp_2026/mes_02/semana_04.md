@@ -10,12 +10,12 @@
 - `std::ifstream`
 - `std::ofstream`
 - abrir
-- leer linea a linea
+- Voy a leer línea a línea
 - escribir
 - comprobar errores
-- separar `main`, logica y utilidades
+- Voy a separar `main`, lógica y utilidades
 
-## Practica
+## Práctica
 
-- guardar notas en archivo
+- Voy a guardar notas en archivo
 - cargar notas al iniciar

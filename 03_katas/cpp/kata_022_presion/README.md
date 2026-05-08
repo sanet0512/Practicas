@@ -1,14 +1,14 @@
-# Kata 022 – Presion
+# Kata 022 – Presión
 
 ## Contenido
-- Leer fuerza y area.
-- Dividir ambos valores para obtener la presion.
+- Voy a leer fuerza y área.
+- Voy a dividir ambos valores para obtener la presión.
 
 ## Checklist
-- Pedir la fuerza aplicada.
-- Pedir el area.
-- Calcular `P = F / A`.
-- Mostrar la presion final.
+- Voy a pedir la fuerza aplicada.
+- Voy a pedir el área.
+- Voy a calcular `P = F / A`.
+- Voy a mostrar la presión final.
 
 ## Archivos esperados
 - `README.md`
@@ -16,6 +16,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Validar que el area no sea cero.
-- Aclarar si la fuerza esta en newtons y el area en metros cuadrados.
-- Mostrar el resultado con unidades.
+- Voy a validar que el área no sea cero.
+- Voy a aclarar si la fuerza está en newtons y el área en metros cuadrados.
+- Voy a mostrar el resultado con unidades.

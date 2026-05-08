@@ -1,15 +1,15 @@
-# Kata 014 – Area total figuras
+# Kata 014 – Área total figuras
 
 ## Contenido
-- Leer los datos de un rectangulo y de un triangulo.
-- Calcular cada area por separado y luego sumar ambas.
+- Voy a leer los datos de un rectángulo y de un triángulo.
+- Voy a calcular cada área por separado y luego sumar ambas.
 
 ## Checklist
-- Pedir base y altura del rectangulo.
-- Calcular el area del rectangulo.
-- Pedir base y altura del triangulo.
-- Calcular el area del triangulo.
-- Mostrar el total de las dos areas.
+- Voy a pedir base y altura del rectángulo.
+- Voy a calcular el área del rectángulo.
+- Voy a pedir base y altura del triángulo.
+- Voy a calcular el área del triángulo.
+- Voy a mostrar el total de las dos áreas.
 
 ## Archivos esperados
 - `README.md`
@@ -17,6 +17,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Mostrar primero un resumen de las formulas.
-- Usar nombres de variables mas uniformes.
-- Validar que ninguna medida sea negativa.
+- Voy a mostrar primero un resumen de las fórmulas.
+- Voy a usar nombres de variables más uniformes.
+- Voy a validar que ninguna medida sea negativa.

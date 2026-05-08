@@ -2,7 +2,7 @@
 
 ## Objetivo general
 
-Construir una base sólida en C++, Linux y backend de sistemas, con práctica constante y proyectos versionados.
+Voy a construir una base sólida en C++, Linux y backend de sistemas, con práctica constante y proyectos versionados.
 
 ## Estructura detallada
 

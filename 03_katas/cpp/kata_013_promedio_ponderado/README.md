@@ -4,12 +4,10 @@
 
 ## Checklist
 
-tu programa debe:
-
-Pedir 3 notas
-Pedir el peso de cada nota
-Calcular el promedio ponderado
-Mostrar el resultado
+- Voy a pedir 3 notas.
+- Voy a pedir el peso de cada nota.
+- Voy a calcular el promedio ponderado.
+- Voy a mostrar el resultado.
 
 ## Archivos esperados
 

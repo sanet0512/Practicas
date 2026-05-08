@@ -12,7 +12,7 @@
 - captura por referencia
 - uso con algoritmos
 
-## Practica
+## Práctica
 
 - filtrar por nivel
 - contar por palabra clave

@@ -1,6 +1,6 @@
 # C++ Study Block
 
-La teoria base de esta seccion ya esta separada en [01_fundamentos/00_index.md](/home/sanet/projects/Cpp/gpt/02_study_blocks/cpp/01_fundamentos/00_index.md:1).
+La teoría base de esta sección ya está separada en [01_fundamentos/00_index.md](/home/sanet/projects/Cpp/gpt/02_study_blocks/cpp/01_fundamentos/00_index.md:1).
 
 ## Orden recomendado
 
@@ -14,4 +14,4 @@ La teoria base de esta seccion ya esta separada en [01_fundamentos/00_index.md](
 
 ## Enfoque actual
 
-Por lo que has trabajado hasta ahora, la base real esta en `01_fundamentos/`: flujo de programa, entrada y salida, tipos, formulas, conversiones, validacion y primeras herramientas de C++ usadas en consola.
+Por lo que has trabajado hasta ahora, la base real está en `01_fundamentos/`: flujo de programa, entrada y salida, tipos, fórmulas, conversiones, validación y primeras herramientas de C++ usadas en consola.

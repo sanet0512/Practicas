@@ -12,5 +12,5 @@
 - constructor por defecto
 - constructor con parametros
 - getters
-- setters con validacion
+- setters con validación
 - metodos `const`

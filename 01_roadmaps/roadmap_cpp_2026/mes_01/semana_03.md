@@ -25,17 +25,17 @@
 ### 3. Funciones
 
 - declaracion
-- definicion
+- definición
 - parametros
 - retorno
 - reutilizacion
 
-## Practica
+## Práctica
 
-- menu en consola
+- menú en consola
 - tabla de multiplicar
 - suma acumulada hasta `n`
 
 ## Cierre semanal
 
-- separas logica repetida en funciones
+- separas lógica repetida en funciones

@@ -4,11 +4,11 @@ Sistema de estudio, práctica y construcción técnica montado en este repositor
 
 ## Principios
 
-- Cada carpeta tiene una función concreta.
-- Los ejercicios no se mezclan con proyectos.
-- Los recursos externos no se mezclan con notas propias.
-- `00_inbox/` es temporal: nada debería quedarse ahí más de 7 días.
-- Todo avance relevante deja rastro en `07_logs/`.
+- Mantengo cada carpeta con una función concreta.
+- No mezclo ejercicios con proyectos.
+- No mezclo recursos externos con notas propias.
+- Uso `00_inbox/` como espacio temporal: no dejo nada ahí más de 7 días.
+- Dejo rastro de cada avance relevante en `07_logs/`.
 
 ## Mapa rápido
 
@@ -29,22 +29,22 @@ Sistema de estudio, práctica y construcción técnica montado en este repositor
 
 ## Flujo diario
 
-1. Revisar `01_roadmaps/current_focus.md`.
-2. Estudiar un bloque en `02_study_blocks/`.
-3. Practicar en `03_katas/` o avanzar un proyecto en `04_projects/active/`.
-4. Registrar el día en `07_logs/daily/`.
-5. Vaciar o reclasificar `00_inbox/`.
+1. Reviso `01_roadmaps/current_focus.md`.
+2. Estudio un bloque en `02_study_blocks/`.
+3. Practico en `03_katas/` o avanzo un proyecto en `04_projects/active/`.
+4. Registro el día en `07_logs/daily/`.
+5. Vacío o reclasifico `00_inbox/`.
 
 ## Flujo semanal
 
-1. Actualizar avances en `09_admin/trackers/progress_tracker.md`.
-2. Revisar pendientes y decidir foco de la semana siguiente.
-3. Mover buenas notas a `05_notes/permanent/`.
-4. Archivar materiales inútiles o duplicados.
+1. Actualizo avances en `09_admin/trackers/progress_tracker.md`.
+2. Reviso pendientes y decido el foco de la semana siguiente.
+3. Muevo buenas notas a `05_notes/permanent/`.
+4. Archivo materiales inútiles o duplicados.
 
 ## Convenciones
 
-- Carpetas ordenadas con prefijos numéricos cuando el orden importe.
-- Archivos con nombres explícitos y en minúsculas con guiones bajos.
-- Cada kata debe incluir contexto, intento, errores y aprendizaje.
-- Cada proyecto real debe tener al menos `README.md`, `docs/`, `src/` y `tests/`.
+- Ordeno carpetas con prefijos numéricos cuando el orden importa.
+- Uso archivos con nombres explícitos, en minúsculas y con guiones bajos.
+- En cada kata incluyo contexto, intento, errores y aprendizaje.
+- En cada proyecto real mantengo al menos `README.md`, `docs/`, `src/` y `tests/`.

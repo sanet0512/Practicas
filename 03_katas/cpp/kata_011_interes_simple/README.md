@@ -1,15 +1,15 @@
-# Kata 011 – Interes simple
+# Kata 011 – Interés simple
 
 ## Contenido
-- Leer capital, tasa y tiempo.
-- Aplicar la formula de interes simple para obtener el resultado.
+- Voy a leer capital, tasa y tiempo.
+- Voy a aplicar la fórmula de interés simple para obtener el resultado.
 
 ## Checklist
-- Pedir el capital inicial.
-- Pedir la tasa de interes.
-- Pedir el tiempo.
-- Calcular el interes simple.
-- Mostrar el resultado final.
+- Voy a pedir el capital inicial.
+- Voy a pedir la tasa de interés.
+- Voy a pedir el tiempo.
+- Voy a calcular el interés simple.
+- Voy a mostrar el resultado final.
 
 ## Archivos esperados
 - `README.md`
@@ -17,6 +17,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Aclarar si la tasa entra en porcentaje o en decimal.
-- Mostrar tambien el monto final ademas del interes.
-- Validar que el tiempo y el capital no sean negativos.
+- Voy a aclarar si la tasa entra en porcentaje o en decimal.
+- Voy a mostrar también el monto final además del interés.
+- Voy a validar que el tiempo y el capital no sean negativos.

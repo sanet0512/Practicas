@@ -6,7 +6,7 @@
 
 ## Objetivo
 
-- Cerrar con un proyecto ensenable y con señales claras de ingenieria real.
+- Voy a cerrar con un proyecto enseñable y con señales claras de ingeniería real.
 
 ## Subdivision
 

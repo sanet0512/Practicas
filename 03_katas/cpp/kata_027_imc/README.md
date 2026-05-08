@@ -1,14 +1,14 @@
 # Kata 027 – Imc
 
 ## Contenido
-- Leer peso y altura.
-- Aplicar la formula del indice de masa corporal.
+- Voy a leer peso y altura.
+- Voy a aplicar la fórmula del índice de masa corporal.
 
 ## Checklist
-- Pedir el peso en kilogramos.
-- Pedir la altura en metros.
-- Calcular `IMC = peso / altura^2`.
-- Mostrar el resultado final.
+- Voy a pedir el peso en kilogramos.
+- Voy a pedir la altura en metros.
+- Voy a calcular `IMC = peso / altura^2`.
+- Voy a mostrar el resultado final.
 
 ## Archivos esperados
 - `README.md`
@@ -16,6 +16,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Clasificar el IMC por rangos.
-- Validar que la altura no sea cero.
-- Mostrar el resultado con mas formato.
+- Voy a clasificar el IMC por rangos.
+- Voy a validar que la altura no sea cero.
+- Voy a mostrar el resultado con más formato.

@@ -1,7 +1,7 @@
 # Notas
 
-La parte interesante aqui es que la velocidad va al cuadrado.
+La parte interesante aquí es que la velocidad va al cuadrado.
 
-Por eso el resultado cambia rapido cuando la velocidad aumenta.
+Por eso el resultado cambia rápido cuando la velocidad aumenta.
 
-Es un buen ejercicio para mezclar fisica basica con operaciones simples.
+Es un buen ejercicio para mezclar física básica con operaciones simples.

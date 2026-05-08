@@ -1,7 +1,7 @@
 # Notas
 
-Lo deje en una version simple: distancia por costo por kilometro.
+Lo deje en una versión simple: distancia por costo por kilómetro.
 
-Mas adelante se puede ampliar para incluir gasolina, peajes o consumo del vehiculo.
+Más adelante se puede ampliar para incluir gasolina, peajes o consumo del vehiculo.
 
-Por ahora me alcanza para practicar un calculo directo con dos datos.
+Por ahora me alcanza para practicar un cálculo directo con dos datos.

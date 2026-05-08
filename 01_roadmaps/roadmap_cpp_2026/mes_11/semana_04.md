@@ -9,5 +9,5 @@
 
 - instalacion limpia
 - comandos minimos
-- troubleshooting basico
-- changelog tecnico
+- troubleshooting básico
+- changelog técnico

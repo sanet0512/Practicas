@@ -2,7 +2,7 @@
 
 ## Foco
 
-- STL basica
+- STL básica
 - iteracion
 - algoritmos
 

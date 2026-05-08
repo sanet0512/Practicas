@@ -1,15 +1,15 @@
-# Kata 003 Circulo
+# Kata 003 Círculo
 
 ## Objetivo
 
-Practicar lectura de datos numéricos, uso de `double` y cálculo del área de un círculo con la constante `pi`.
+Voy a practicar lectura de datos numéricos, uso de `double` y cálculo del área de un círculo con la constante `pi`.
 
 ## Checklist
 
-- Leer el radio desde teclado.
-- Calcular el área con la fórmula `pi * r * r`.
-- Mostrar el resultado en consola.
-- Usar `std::numbers::pi` para evitar valores aproximados escritos a mano.
+- Voy a leer el radio desde teclado.
+- Voy a calcular el área con la fórmula `pi * r * r`.
+- Voy a mostrar el resultado en consola.
+- Voy a usar `std::numbers::pi` para evitar valores aproximados escritos a mano.
 
 ## Archivos esperados
 
@@ -19,6 +19,6 @@ Practicar lectura de datos numéricos, uso de `double` y cálculo del área de u
 
 ## Pasos siguientes
 
-- Validar que el radio sea un número válido.
-- Evitar radios negativos.
-- Mejorar el formato del mensaje de salida.
+- Voy a validar que el radio sea un número válido.
+- Voy a evitar radios negativos.
+- Voy a mejorar el formato del mensaje de salida.

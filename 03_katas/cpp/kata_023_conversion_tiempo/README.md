@@ -1,15 +1,15 @@
-# Kata 023 – Conversion tiempo
+# Kata 023 – Conversión tiempo
 
 ## Contenido
-- Leer una cantidad total de segundos.
+- Voy a leer una cantidad total de segundos.
 - Convertirla a horas, minutos y segundos.
 
 ## Checklist
-- Pedir el total de segundos.
-- Calcular las horas completas.
-- Obtener el resto.
-- Calcular los minutos.
-- Mostrar el sobrante como segundos.
+- Voy a pedir el total de segundos.
+- Voy a calcular las horas completas.
+- Voy a obtener el resto.
+- Voy a calcular los minutos.
+- Voy a mostrar el sobrante como segundos.
 
 ## Archivos esperados
 - `README.md`
@@ -17,6 +17,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Comparar este ejercicio con el kata 015 porque son inversos.
-- Validar que el valor ingresado no sea negativo.
-- Probar con varios casos grandes y pequenos.
+- Voy a comparar este ejercicio con el kata 015 porque son inversos.
+- Voy a validar que el valor ingresado no sea negativo.
+- Voy a probar con varios casos grandes y pequeños.

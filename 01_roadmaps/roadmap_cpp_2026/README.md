@@ -8,7 +8,7 @@ Este roadmap reorganiza el plan anual en una ruta operativa por meses, niveles y
 
 - Ritmo recomendado: 10 a 15 horas por semana.
 - Distribución recomendada: 70% práctica, 30% teoría.
-- Cada mes debe terminar con proyecto, README, bitácora y validación mínima.
+- Cada mes lo cierro con proyecto, README, bitácora y validación mínima.
 - No abrir el siguiente mes si el actual no tiene notas, ejercicios y una entrega funcional.
 
 ## Niveles globales

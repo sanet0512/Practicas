@@ -1,4 +1,4 @@
-# Viejo vs nuevo en lo que ya usaste
+# Viejo vs nuevo en lo que ya usé
 
 ## `using namespace std;` frente a `std::`
 
@@ -8,13 +8,13 @@ En `Kata_002_Triangulo` aparece:
 using namespace std;
 ```
 
-Eso fue muy comun y todavia se ve mucho en ejemplos pequenos. Pero en codigo mas cuidado suele preferirse escribir `std::cout`, `std::cin`, `std::string` y compania de forma explicita.
+Eso fue muy común y todavía se ve mucho en ejemplos pequeños. Pero en código más cuidado suele preferirse escribir `std::cout`, `std::cin`, `std::string` y compañía de forma explícita.
 
-La razon es simple: evita mezclar nombres del espacio estandar con nombres propios y deja mas claro de donde viene cada cosa.
+La razón es simple: evita mezclar nombres del espacio estándar con nombres propios y deja más claro de dónde viene cada cosa.
 
-Para ejercicios pequenos no es un drama, pero la costumbre mas sana a largo plazo es evitar `using namespace std;` en archivos normales.
+Para ejercicios pequeños no es un drama, pero la costumbre más sana a largo plazo es evitar `using namespace std;` en archivos normales.
 
-## Aproximacion manual de `pi` frente a constante estandar
+## Aproximación manual de `pi` frente a constante estándar
 
 Viejo:
 
@@ -22,32 +22,32 @@ Viejo:
 double pi = 3.1416;
 ```
 
-Mas actual:
+Más actual:
 
 ```cpp
 #include <numbers>
 double area = std::numbers::pi * r * r;
 ```
 
-La segunda opcion comunica mejor la intencion y evita depender de una aproximacion inventada a mano.
+La segunda opción comunica mejor la intención y evita depender de una aproximación inventada a mano.
 
 ## `pow(x, 2)` frente a `x * x`
 
-Viejo o mas pesado para este caso:
+Viejo o más pesado para este caso:
 
 ```cpp
 pow(x, 2)
 ```
 
-Mas claro para cuadrados simples:
+Más claro para cuadrados simples:
 
 ```cpp
 x * x
 ```
 
-Esto no significa que `pow` sea mala. Solo que no siempre es la herramienta mas limpia para problemas sencillos.
+Esto no significa que `pow` sea mala. Solo que no siempre es la herramienta más limpia para problemas sencillos.
 
-## Todo en una linea frente a pasos intermedios
+## Todo en una línea frente a pasos intermedios
 
 Viejo habito de principiante:
 
@@ -55,7 +55,7 @@ Viejo habito de principiante:
 std::cout << (-b + std::sqrt((b * b) - (4 * a * c))) / (2 * a) << '\n';
 ```
 
-Mas claro:
+Más claro:
 
 ```cpp
 double delta = (b * b) - (4 * a * c);
@@ -64,11 +64,11 @@ double denominador = 2 * a;
 double x1 = (-b + raiz_delta) / denominador;
 ```
 
-La segunda forma suele ser mejor porque se puede revisar, explicar y depurar. Esto encaja directamente con lo que ya viste en matematicas: una formula larga suele ser mas segura cuando se descompone.
+La segunda forma suele ser mejor porque se puede revisar, explicar y depurar. Esto encaja directamente con lo que ya viste en matemáticas: una fórmula larga suele ser más segura cuando se descompone.
 
 ## Enteros por costumbre frente a tipo correcto
 
-En algunos ejercicios como promedio o velocidad usaste `int` donde el problema realmente podia necesitar decimales. Eso es muy comun al empezar.
+En algunos ejercicios como promedio o velocidad usé `int` donde el problema realmente podia necesitar decimales. Eso es muy común al empezar.
 
 Viejo habito:
 
@@ -86,25 +86,25 @@ double tiempo;
 double velocidad = distancia / tiempo;
 ```
 
-La practica buena no es usar siempre `double`, sino usar el tipo que representa mejor el problema real.
+La práctica buena no es usar siempre `double`, sino usar el tipo que representa mejor el problema real.
 
 ## Escribir solo para que compile frente a escribir para entender
 
-Una forma vieja de aprender C++ es obsesionarse con que el programa "funcione" aunque quede crudo. La forma mas sana es pedirte tambien claridad minima:
+Una forma vieja de aprender C++ es obsesionarse con que el programa "funcione" aunque quede crudo. La forma más sana es pedirte también claridad mínima:
 
 - nombres con significado
-- formulas separadas cuando hace falta
-- validaciones basicas
+- fórmulas separadas cuando hace falta
+- validaciones básicas
 - includes correctos
 - tipos adecuados
 
-Eso ya es una mejora de calidad aunque el programa siga siendo pequeno.
+Eso ya es una mejora de calidad aunque el programa siga siendo pequeño.
 
-## Lo viejo no siempre esta mal
+## Lo viejo no siempre está mal
 
-Tambien conviene no caer en el extremo contrario. Que algo sea viejo no significa que sea inutil. `std::cout`, `std::cin`, `std::sqrt`, una multiplicacion directa o una condicion sencilla siguen siendo completamente validos.
+También conviene no caer en el extremo contrario. Que algo sea viejo no significa que sea inútil. `std::cout`, `std::cin`, `std::sqrt`, una multiplicación directa o una condición sencilla siguen siendo completamente válidos.
 
-La pregunta util no es "esto es nuevo o viejo". La pregunta util es:
+La pregunta útil no es "esto es nuevo o viejo". La pregunta útil es:
 
 - se entiende bien
 - representa bien el problema

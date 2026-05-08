@@ -1,7 +1,7 @@
 # Notas
 
-Otra vez aparece una division sencilla, pero con una formula de fisica bastante conocida.
+Otra vez aparece una división sencilla, pero con una fórmula de física bastante conocida.
 
-Si el area fuera cero el programa tendria un problema, asi que esa validacion seria importante.
+Si el área fuera cero el programa tendría un problema, así que esa validación sería importante.
 
-Por lo demas, el ejercicio esta bien para seguir practicando entrada y salida.
+Por lo demas, el ejercicio está bien para seguir practicando entrada y salida.

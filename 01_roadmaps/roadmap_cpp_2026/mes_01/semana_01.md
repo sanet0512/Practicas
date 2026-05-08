@@ -4,17 +4,17 @@
 
 - entorno
 - terminal
-- modelo de compilacion
+- modelo de compilación
 
 ## Subniveles
 
 ### 1. Herramientas base
 
-- instalar `g++` o `clang++`
-- instalar `cmake`
-- instalar `git`
-- instalar `clangd`
-- configurar editor
+- Voy a instalar `g++` o `clang++`
+- Voy a instalar `cmake`
+- Voy a instalar `git`
+- Voy a instalar `clangd`
+- Voy a configurar editor
 
 ### 2. Terminal sin miedo
 
@@ -32,16 +32,16 @@
 - archivo `.cpp`
 - archivo `.h` o `.hpp`
 - preprocesado
-- compilacion
+- compilación
 - enlace
 - ejecutable
 
-## Practica
+## Práctica
 
-- crear carpeta de pruebas
-- compilar un `main.cpp`
-- ejecutar binario desde terminal
+- Voy a crear carpeta de pruebas
+- Voy a compilar un `main.cpp`
+- Voy a ejecutar binario desde terminal
 
 ## Cierre semanal
 
-- puedo explicar que hace el compilador y que hace el linker
+- puedo explicar qué hace el compilador y qué hace el linker

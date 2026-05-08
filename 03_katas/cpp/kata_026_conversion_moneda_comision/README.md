@@ -1,15 +1,15 @@
-# Kata 026 – Conversion moneda comision
+# Kata 026 – Conversión moneda comisión
 
 ## Contenido
-- Leer una cantidad de dinero, la tasa de cambio y la comision.
-- Convertir el monto y restar la comision final.
+- Voy a leer una cantidad de dinero, la tasa de cambio y la comisión.
+- Voy a convertir el monto y restar la comisión final.
 
 ## Checklist
-- Pedir el dinero a convertir.
-- Pedir la tasa de cambio.
-- Pedir el porcentaje de comision.
-- Calcular el valor convertido.
-- Restar la comision y mostrar el total final.
+- Voy a pedir el dinero a convertir.
+- Voy a pedir la tasa de cambio.
+- Voy a pedir el porcentaje de comisión.
+- Voy a calcular el valor convertido.
+- Voy a restar la comisión y mostrar el total final.
 
 ## Archivos esperados
 - `README.md`
@@ -17,6 +17,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Aclarar mejor si la tasa multiplica o divide segun la moneda base.
-- Mostrar el valor bruto y el valor neto por separado.
-- Validar que la comision no sea negativa.
+- Voy a aclarar mejor si la tasa multiplica o divide según la moneda base.
+- Voy a mostrar el valor bruto y el valor neto por separado.
+- Voy a validar que la comisión no sea negativa.

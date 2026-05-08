@@ -1,14 +1,14 @@
 # Kata 020 – Densidad
 
 ## Contenido
-- Leer masa y volumen.
-- Dividir ambos valores para calcular la densidad.
+- Voy a leer masa y volumen.
+- Voy a dividir ambos valores para calcular la densidad.
 
 ## Checklist
-- Pedir la masa.
-- Pedir el volumen.
-- Aplicar la formula `d = m / v`.
-- Mostrar el resultado en consola.
+- Voy a pedir la masa.
+- Voy a pedir el volumen.
+- Voy a aplicar la fórmula `d = m / v`.
+- Voy a mostrar el resultado en consola.
 
 ## Archivos esperados
 - `README.md`
@@ -16,6 +16,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Aclarar las unidades de masa y volumen.
-- Validar que el volumen no sea cero.
-- Mostrar el resultado con unidades al final.
+- Voy a aclarar las unidades de masa y volumen.
+- Voy a validar que el volumen no sea cero.
+- Voy a mostrar el resultado con unidades al final.

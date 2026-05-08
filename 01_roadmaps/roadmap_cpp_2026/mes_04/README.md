@@ -1,4 +1,4 @@
-# Mes 04. C++ moderno util de verdad
+# Mes 04. C++ moderno útil de verdad
 
 ## Nivel
 
@@ -6,7 +6,7 @@
 
 ## Objetivo
 
-- Escribir C++ mas limpio, expresivo y moderno.
+- Voy a escribir C++ más limpio, expresivo y moderno.
 
 ## Subdivision
 

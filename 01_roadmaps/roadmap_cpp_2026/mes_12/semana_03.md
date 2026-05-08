@@ -7,7 +7,7 @@
 
 ## Subniveles
 
-- profiling basico
+- profiling básico
 - uso de memoria
 - README serio
 - decisiones tecnicas

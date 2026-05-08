@@ -2,15 +2,15 @@
 
 ## Objetivo
 
-Practicar conversion de unidades de longitud a partir de un mismo valor base y mostrar varios resultados relacionados.
+Voy a practicar conversión de unidades de longitud a partir de un mismo valor base y mostrar varios resultados relacionados.
 
 ## Checklist
 
-- Pedir una medida en metros.
-- Leer el valor con `std::cin`.
-- Calcular su equivalente en centimetros.
-- Calcular su equivalente en milimetros.
-- Mostrar los tres valores en consola.
+- Voy a pedir una medida en metros.
+- Voy a leer el valor con `std::cin`.
+- Voy a calcular su equivalente en centímetros.
+- Voy a calcular su equivalente en milímetros.
+- Voy a mostrar los tres valores en consola.
 
 ## Archivos esperados
 - `README.md`
@@ -19,6 +19,6 @@ Practicar conversion de unidades de longitud a partir de un mismo valor base y m
 
 ## Pasos siguientes
 
-- Aclarar mejor los mensajes para que las unidades queden consistentes.
-- Validar que el valor introducido sea numerico.
-- Formatear la salida si se quieren controlar los decimales.
+- Voy a aclarar mejor los mensajes para que las unidades queden consistentes.
+- Voy a validar que el valor introducido sea numérico.
+- Voy a formatear la salida si quiero controlar los decimales.

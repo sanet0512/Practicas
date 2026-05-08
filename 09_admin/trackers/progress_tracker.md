@@ -1,6 +1,6 @@
 # Progress Tracker
 
-| Area | Estado | Siguiente paso |
+| Área | Estado | Siguiente paso |
 | --- | --- | --- |
 | C++ | En curso | Corregir katas iniciales |
 | Linux | Pendiente activo | Crear primeras notas de terminal y permisos |

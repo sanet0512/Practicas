@@ -11,5 +11,5 @@
 - response
 - metodo
 - ruta
-- codigo de estado
+- código de estado
 - cabeceras

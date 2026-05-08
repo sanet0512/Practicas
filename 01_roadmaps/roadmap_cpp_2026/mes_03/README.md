@@ -1,4 +1,4 @@
-# Mes 03. Structs, clases simples y STL basica
+# Mes 03. Structs, clases simples y STL básica
 
 ## Nivel
 
@@ -6,7 +6,7 @@
 
 ## Objetivo
 
-- Modelar datos con claridad y empezar a usar STL y algoritmos con criterio.
+- Voy a modelar datos con claridad y empezar a usar STL y algoritmos con criterio.
 
 ## Subdivision
 

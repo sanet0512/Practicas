@@ -2,16 +2,16 @@
 
 ## Foco
 
-- complejidad basica
+- complejidad básica
 - diseño del inventario
 
 ## Subniveles
 
 - busqueda lineal
 - coste de ordenar
-- separar modelo, almacenamiento y menu
+- Voy a separar modelo, almacenamiento y menú
 
-## Practica
+## Práctica
 
 - ordenar por nombre, precio y stock
 - documentar decisiones de diseño

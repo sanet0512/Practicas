@@ -2,14 +2,14 @@
 
 ## Prioridad principal
 
-- Consolidar fundamentos de C++ y flujo de estudio sostenible.
+- Voy a consolidar fundamentos de C++ y flujo de estudio sostenible.
 
 ## Esta semana
 
-- Resolver 3 katas de C++.
-- Corregir y documentar los ejercicios iniciales.
-- Dejar listo un primer proyecto activo pequeño.
-- Registrar 5 entradas diarias en `07_logs/daily/`.
+- Voy a resolver 3 katas de C++.
+- Voy a corregir y documentar los ejercicios iniciales.
+- Voy a dejar listo un primer proyecto activo pequeño.
+- Voy a registrar 5 entradas diarias en `07_logs/daily/`.
 
 ## Criterio de avance
 

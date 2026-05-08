@@ -4,7 +4,7 @@ Práctica corta, repetible y acumulativa.
 
 ## Regla
 
-Un kata no es un proyecto. Si el ejercicio crece y empieza a necesitar `src/`, `tests/` y `docs/`, debe migrar a `04_projects/`.
+Un kata no es un proyecto. Si el ejercicio crece y empieza a necesitar `src/`, `tests/` y `docs/`, lo migro a `04_projects/`.
 
 ## Estructura mínima por kata
 

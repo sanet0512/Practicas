@@ -6,7 +6,7 @@
 
 ## Objetivo
 
-- Entender recursos, ownership y vida de objetos sin gestion manual temeraria.
+- Voy a entender recursos, ownership y vida de objetos sin gestión manual temeraria.
 
 ## Subdivision
 

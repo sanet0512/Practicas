@@ -1,14 +1,14 @@
 # Kata 010 – Precio con iva
 
 ## Contenido
-- Leer el precio base de un producto.
-- Aplicar el porcentaje de IVA y mostrar el total.
+- Voy a leer el precio base de un producto.
+- Voy a aplicar el porcentaje de IVA y mostrar el total.
 
 ## Checklist
-- Pedir el precio del producto.
-- Calcular el IVA del 19%.
-- Sumar el impuesto al precio base.
-- Mostrar el precio final.
+- Voy a pedir el precio del producto.
+- Voy a calcular el IVA del 19%.
+- Voy a sumar el impuesto al precio base.
+- Voy a mostrar el precio final.
 
 ## Archivos esperados
 - `README.md`
@@ -16,6 +16,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Hacer que el porcentaje de IVA tambien se pueda ingresar.
-- Separar el subtotal y el valor del impuesto en la salida.
-- Validar que el precio no sea negativo.
+- Voy a hacer que el porcentaje de IVA también se pueda ingresar.
+- Voy a separar el subtotal y el valor del impuesto en la salida.
+- Voy a validar que el precio no sea negativo.

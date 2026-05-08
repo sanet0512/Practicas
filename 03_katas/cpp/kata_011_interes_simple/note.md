@@ -1,6 +1,6 @@
 # Notas
 
-La idea aqui es usar la formula mas directa del interes simple: `capital * tasa * tiempo`.
+La idea aquí es usar la fórmula más directa del interés simple: `capital * tasa * tiempo`.
 
 Este tipo de ejercicio sirve bastante para acostumbrarse a leer varios datos seguidos.
 

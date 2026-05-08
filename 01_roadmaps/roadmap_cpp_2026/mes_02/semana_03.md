@@ -13,7 +13,7 @@
 - paso por referencia
 - referencia constante
 
-## Practica
+## Práctica
 
 - refactor de funciones que copian demasiado
 - ejemplo con `const std::string&`

@@ -2,8 +2,8 @@
 
 ## Foco
 
-- errores de compilacion
-- Git basico
+- errores de compilación
+- Git básico
 - bitacora
 
 ## Subniveles
@@ -15,7 +15,7 @@
 - tipo incompatible
 - retorno invalido
 
-### 2. Git minimo
+### 2. Git mínimo
 
 - `git init`
 - `git status`
@@ -23,17 +23,17 @@
 - `git commit`
 - `git log`
 
-### 3. Bitacora tecnica
+### 3. Bitacora técnica
 
 - que estudie
 - que rompi
 - como lo corregi
 
-## Practica
+## Práctica
 
 - subir el proyecto del mes a un repo local
 - dejar 5 commits utiles
 
 ## Cierre semanal
 
-- lees errores simples sin paralizarte
+- leo errores simples sin paralizarme

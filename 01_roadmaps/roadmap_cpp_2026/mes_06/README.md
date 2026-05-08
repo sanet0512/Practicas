@@ -6,7 +6,7 @@
 
 ## Objetivo
 
-- Construir software verificable, depurable y con estructura profesional minima.
+- Voy a construir software verificable, depurable y con estructura profesional mínima.
 
 ## Subdivision
 
@@ -17,4 +17,4 @@
 
 ## Proyecto del mes
 
-- Libreria reutilizable mas CLI con tests.
+- Libreria reutilizable más CLI con tests.

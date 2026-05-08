@@ -1,15 +1,15 @@
-# Kata 016 – Dias a anos meses dias
+# Kata 016 – Días a años meses días
 
 ## Contenido
-- Leer una cantidad total de dias.
-- Separarla en anos, meses y dias sobrantes.
+- Voy a leer una cantidad total de días.
+- Separarla en años, meses y días sobrantes.
 
 ## Checklist
-- Pedir el total de dias.
-- Calcular los anos usando divisiones enteras.
-- Obtener el resto de dias.
-- Calcular los meses con el resto.
-- Mostrar anos, meses y dias finales.
+- Voy a pedir el total de días.
+- Voy a calcular los años usando divisiones enteras.
+- Voy a obtener el resto de días.
+- Voy a calcular los meses con el resto.
+- Voy a mostrar años, meses y días finales.
 
 ## Archivos esperados
 - `README.md`
@@ -17,6 +17,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Aclarar que se esta usando el criterio de 365 dias por ano y 30 por mes.
-- Validar que el numero ingresado no sea negativo.
-- Probar varios casos para revisar bien los restos.
+- Voy a aclarar que se está usando el criterio de 365 días por año y 30 por mes.
+- Voy a validar que el número ingresado no sea negativo.
+- Voy a probar varios casos para revisar bien los restos.

@@ -1,16 +1,16 @@
-# Kata 018 – Ecuacion segundo grado
+# Kata 018 – Ecuación segundo grado
 
 ## Contenido
-- Leer los coeficientes `a`, `b`, `c` y un valor de `x`.
-- Evaluar la expresion `ax^2 + bx + c`.
+- Voy a leer los coeficientes `a`, `b`, `c` y un valor de `x`.
+- Voy a evaluar la expresión `ax^2 + bx + c`.
 
 ## Checklist
-- Pedir el valor de `a`.
-- Pedir el valor de `b`.
-- Pedir el valor de `c`.
-- Pedir el valor de `x`.
-- Calcular el resultado de la ecuacion.
-- Mostrar la salida en consola.
+- Voy a pedir el valor de `a`.
+- Voy a pedir el valor de `b`.
+- Voy a pedir el valor de `c`.
+- Voy a pedir el valor de `x`.
+- Voy a calcular el resultado de la ecuación.
+- Voy a mostrar la salida en consola.
 
 ## Archivos esperados
 - `README.md`
@@ -18,6 +18,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Mostrar la formula completa antes de pedir los datos.
-- Separar mejor las entradas para que no haya confusion.
-- Probar con valores positivos y negativos.
+- Voy a mostrar la fórmula completa antes de pedir los datos.
+- Voy a separar mejor las entradas para que no haya confusión.
+- Voy a probar con valores positivos y negativos.

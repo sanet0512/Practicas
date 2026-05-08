@@ -1,10 +1,10 @@
 # Math and CS Study Block
 
-Esta seccion recoge las formulas matematicas que ya has usado en tus katas de C++. La idea no es hacer matematicas abstractas, sino explicar lo justo para entender:
+Esta sección recoge las fórmulas matemáticas que ya he usado en mis katas de C++. La idea no es hacer matemáticas abstractas, sino explicar lo justo para entender:
 
-- que significa cada formula
-- en que ejercicios la aplicaste
-- por que en codigo suele ser mejor desglosarla en pasos
+- que significa cada fórmula
+- en qué ejercicios la apliqué
+- por qué en código suele ser mejor desglosarla en pasos
 
 ## Orden recomendado
 
@@ -17,4 +17,4 @@ Esta seccion recoge las formulas matematicas que ya has usado en tus katas de C+
 
 ## Idea central
 
-Una formula en papel puede parecer simple, pero al pasarla a codigo conviene separarla en partes. Eso hace mas facil comprobar unidades, detectar errores de parentesis, revisar valores intermedios y entender en que paso se rompe el resultado si algo sale mal.
+Una fórmula en papel puede parecer simple, pero al pasarla a código conviene separarla en partes. Eso hace más fácil comprobar unidades, detectar errores de paréntesis, revisar valores intermedios y entender en que paso se rompe el resultado si algo sale mal.

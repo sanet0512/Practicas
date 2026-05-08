@@ -6,7 +6,7 @@
 
 ## Objetivo
 
-- Entender el sistema operativo, procesos y shell como parte del trabajo normal.
+- Voy a entender el sistema operativo, procesos y shell como parte del trabajo normal.
 
 ## Subdivision
 

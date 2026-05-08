@@ -1,15 +1,15 @@
 # Kata 025 – Bhaskara
 
 ## Contenido
-- Leer los coeficientes `a`, `b` y `c`.
-- Calcular las soluciones reales de una ecuacion cuadratica usando Bhaskara.
+- Voy a leer los coeficientes `a`, `b` y `c`.
+- Voy a calcular las soluciones reales de una ecuación cuadrática usando Bhaskara.
 
 ## Checklist
-- Pedir `a`, `b` y `c`.
-- Calcular el discriminante.
-- Revisar si hay soluciones reales.
-- Aplicar la formula para obtener `x1` y `x2`.
-- Mostrar los resultados.
+- Voy a pedir `a`, `b` y `c`.
+- Voy a calcular el discriminante.
+- Voy a revisar si hay soluciones reales.
+- Voy a aplicar la fórmula para obtener `x1` y `x2`.
+- Voy a mostrar los resultados.
 
 ## Archivos esperados
 - `README.md`
@@ -17,6 +17,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Manejar aparte el caso de una sola raiz cuando `delta` sea cero.
-- Mostrar tambien el valor del discriminante.
-- Explicar mejor por que `a` no puede ser cero.
+- Voy a manejar aparte el caso de una sola raíz cuando `delta` sea cero.
+- Voy a mostrar también el valor del discriminante.
+- Voy a explicar mejor por qué `a` no puede ser cero.

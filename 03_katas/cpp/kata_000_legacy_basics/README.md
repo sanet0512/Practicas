@@ -8,4 +8,4 @@ Zona de migración para ejercicios viejos que estaban sueltos en la raíz del re
 
 ## Próximo paso
 
-- Reescribir con validación mínima y mensajes más claros.
+- Voy a reescribir con validación mínima y mensajes más claros.

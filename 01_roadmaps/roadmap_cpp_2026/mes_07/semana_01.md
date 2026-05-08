@@ -10,7 +10,7 @@
 
 - lectura
 - escritura
-- ejecucion
+- ejecución
 - `chmod`
 - `PATH`
 - variables de entorno

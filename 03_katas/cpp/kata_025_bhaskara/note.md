@@ -1,7 +1,7 @@
 # Notas
 
-Aqui ya no evalúo la expresion: ahora busco las raices reales.
+Aquí ya no evalúo la expresión: ahora busco las raíces reales.
 
-La parte clave es el discriminante porque me dice si puedo sacar raiz real o no.
+La parte clave es el discriminante porque me dice si puedo sacar raíz real o no.
 
-Tambien tuve que controlar el caso donde `a` vale cero.
+También tuve que controlar el caso donde `a` vale cero.

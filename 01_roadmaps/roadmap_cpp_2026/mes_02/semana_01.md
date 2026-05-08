@@ -10,11 +10,11 @@
 - longitud
 - concatenacion
 - comparacion
-- acceso por indice
+- acceso por índice
 - `std::getline`
 - mezcla de `cin` y `getline`
 
-## Practica
+## Práctica
 
 - capturar nombre completo
 - buscar palabra en texto

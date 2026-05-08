@@ -1,7 +1,7 @@
 # Notas
 
-Este ejercicio mezcla dos operaciones: conversion y descuento por comision.
+Este ejercicio mezcla dos operaciones: conversión y descuento por comisión.
 
-Primero saco el valor convertido y despues aplico el porcentaje a descontar.
+Primero saco el valor convertido y después aplico el porcentaje a descontar.
 
-Lo unico que convendria dejar mas claro es la direccion exacta de la tasa de cambio.
+Lo único que convendría dejar más claro es la dirección exacta de la tasa de cambio.

@@ -8,7 +8,7 @@
 ## Subniveles
 
 - JSON
-- validacion de payload
+- validación de payload
 - archivo de config
 - variables de entorno
 - no hardcodear credenciales

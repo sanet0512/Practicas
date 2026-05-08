@@ -1,14 +1,14 @@
 # Kata 024 – Costo viaje
 
 ## Contenido
-- Leer los kilometros recorridos y el precio por kilometro.
-- Multiplicar ambos valores para obtener el costo total del viaje.
+- Voy a leer los kilómetros recorridos y el precio por kilómetro.
+- Voy a multiplicar ambos valores para obtener el costo total del viaje.
 
 ## Checklist
-- Pedir la distancia recorrida.
-- Pedir el costo por kilometro.
-- Calcular el total del viaje.
-- Mostrar el resultado en consola.
+- Voy a pedir la distancia recorrida.
+- Voy a pedir el costo por kilómetro.
+- Voy a calcular el total del viaje.
+- Voy a mostrar el resultado en consola.
 
 ## Archivos esperados
 - `README.md`
@@ -16,6 +16,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Agregar peajes u otros costos extra.
-- Validar que los kilometros no sean negativos.
-- Mostrar el costo con una salida mas detallada.
+- Voy a agregar peajes u otros costos extra.
+- Voy a validar que los kilómetros no sean negativos.
+- Voy a mostrar el costo con una salida más detallada.

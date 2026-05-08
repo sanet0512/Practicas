@@ -1,15 +1,15 @@
 # Kata 015 – Tiempo total segundos
 
 ## Contenido
-- Leer horas, minutos y segundos por separado.
-- Convertir todo a una sola cantidad total de segundos.
+- Voy a leer horas, minutos y segundos por separado.
+- Voy a convertir todo a una sola cantidad total de segundos.
 
 ## Checklist
-- Pedir las horas.
-- Pedir los minutos.
-- Pedir los segundos.
-- Convertir horas y minutos a segundos.
-- Sumar todo y mostrar el resultado final.
+- Voy a pedir las horas.
+- Voy a pedir los minutos.
+- Voy a pedir los segundos.
+- Voy a convertir horas y minutos a segundos.
+- Voy a sumar todo y mostrar el resultado final.
 
 ## Archivos esperados
 - `README.md`
@@ -17,6 +17,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Validar que minutos y segundos no superen 59.
-- Aclarar mejor el formato esperado de entrada.
-- Hacer el ejercicio inverso como practica adicional.
+- Voy a validar que minutos y segundos no superen 59.
+- Voy a aclarar mejor el formato esperado de entrada.
+- Voy a hacer el ejercicio inverso como práctica adicional.

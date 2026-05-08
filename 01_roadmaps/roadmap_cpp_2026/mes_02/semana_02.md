@@ -8,14 +8,14 @@
 ## Subniveles
 
 - array fijo
-- limites e indices validos
+- limites e indices válidos
 - `std::vector`
 - `push_back`
 - `size`
 - recorrido
 - modificacion
 
-## Practica
+## Práctica
 
 - lista de tareas en memoria
-- promedio de un conjunto de numeros
+- promedio de un conjunto de números

@@ -1,9 +1,9 @@
 # Fundamentos
 
-Esta carpeta separa la teoria base que ya aparece en tus katas actuales. La idea es distinguir entre dos cosas:
+Esta carpeta separa la teoría base que ya aparece en mis katas actuales. La idea es distinguir entre dos cosas:
 
-- fundamentos generales de programacion, que sirven aunque cambies de lenguaje
-- fundamentos concretos de C++ que ya has usado en practica
+- fundamentos generales de programación, que sirven aunque cambies de lenguaje
+- fundamentos concretos de C++ que ya he usado en práctica
 
 ## Orden recomendado
 
@@ -21,4 +21,4 @@ Esta carpeta separa la teoria base que ya aparece en tus katas actuales. La idea
 
 ## Idea central
 
-Hasta ahora mi base no va de temas avanzados. Va de representar un problema con datos correctos, pedir entrada, aplicar una formula o una transformacion y devolver una salida entendible. Lo que cambia entre archivos es desde que angulo miras ese mismo proceso.
+Hasta ahora mi base no va de temas avanzados. Va de representar un problema con datos correctos, pedir entrada, aplicar una fórmula o una transformación y devolver una salida entendible. Lo que cambia entre archivos es desde qué ángulo miro ese mismo proceso.

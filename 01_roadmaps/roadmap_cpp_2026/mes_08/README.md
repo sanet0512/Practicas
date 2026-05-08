@@ -6,7 +6,7 @@
 
 ## Objetivo
 
-- Entrar en TCP/IP, sockets y comunicacion cliente-servidor basica.
+- Voy a entrar en TCP/IP, sockets y comunicación cliente-servidor básica.
 
 ## Subdivision
 
@@ -17,4 +17,4 @@
 
 ## Proyecto del mes
 
-- Chat TCP basico.
+- Chat TCP básico.

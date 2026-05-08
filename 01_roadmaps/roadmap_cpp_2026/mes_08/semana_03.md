@@ -8,7 +8,7 @@
 ## Subniveles
 
 - mensaje delimitado
-- validacion
+- validación
 - puerto ocupado
 - lectura parcial
 - desconexion del peer

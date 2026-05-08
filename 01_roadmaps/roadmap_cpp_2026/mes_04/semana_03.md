@@ -4,7 +4,7 @@
 
 - organizacion
 - sobrecarga
-- validacion
+- validación
 
 ## Subniveles
 
@@ -12,4 +12,4 @@
 - evitar `using namespace std;`
 - sobrecarga de funciones
 - firmas claras
-- validar entrada
+- Voy a validar entrada

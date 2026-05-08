@@ -1,4 +1,4 @@
-# Algebra y raices
+# Álgebra y raíces
 
 ## Hipotenusa
 
@@ -6,13 +6,13 @@
 hipotenusa = sqrt(a^2 + b^2)
 ```
 
-Es el teorema de Pitagoras aplicado a un triangulo rectangulo.
+Es el teorema de Pitágoras aplicado a un triángulo rectángulo.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `kata_017_hipotenusa`
 
-En codigo es mas claro asi:
+En código es más claro así:
 
 ```text
 a2 = a * a
@@ -21,7 +21,7 @@ suma = a2 + b2
 hipotenusa = sqrt(suma)
 ```
 
-Eso deja ver exactamente donde podria estar un error.
+Eso deja ver exactamente donde podría estar un error.
 
 ## Distancia entre dos puntos
 
@@ -29,13 +29,13 @@ Eso deja ver exactamente donde podria estar un error.
 d = sqrt((x2 - x1)^2 + (y2 - y1)^2)
 ```
 
-Matematicamente es una extension de Pitagoras en el plano.
+Matematicamente es una extension de Pitágoras en el plano.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `kata_019_distancia_dos_puntos`
 
-La forma desglosada es especialmente util:
+La forma desglosada es especialmente útil:
 
 ```text
 dx = x2 - x1
@@ -45,17 +45,17 @@ dy2 = dy * dy
 d = sqrt(dx2 + dy2)
 ```
 
-Si intentas hacerlo todo de una vez, es mas facil perder un signo o mezclar coordenadas.
+Si intentas hacerlo todo de una vez, es más fácil perder un signo o mezclar coordenadas.
 
-## Evaluacion de una ecuacion cuadratica
+## Evaluación de una ecuación cuadrática
 
 ```text
 y = ax^2 + bx + c
 ```
 
-Aqui no buscas raices. Solo calculas el valor de la expresion para un `x` dado.
+Aquí no busco raíces. Solo calculo el valor de la expresión para un `x` dado.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `kata_018_ecuacion_segundo_grado`
 
@@ -67,17 +67,17 @@ termino2 = b * x
 y = termino1 + termino2 + c
 ```
 
-Esto ayuda a revisar si el error esta en el termino cuadratico, en el lineal o en la suma final.
+Esto ayuda a revisar si el error está en el término cuadrático, en el lineal o en la suma final.
 
-## Formula cuadratica o Bhaskara
+## Fórmula cuadrática o Bhaskara
 
 ```text
 x = (-b +- sqrt(b^2 - 4ac)) / 2a
 ```
 
-Sirve para encontrar las raices de una ecuacion cuadratica.
+Sirve para encontrar las raíces de una ecuación cuadrática.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `kata_025_bhaskara`
 - `kata_029_Formula_cuadratica`
@@ -88,13 +88,13 @@ La parte clave es el discriminante:
 delta = b^2 - 4ac
 ```
 
-Segun su valor:
+Según su valor:
 
 - si `delta < 0`, no hay soluciones reales
-- si `delta = 0`, hay una sola raiz real repetida
+- si `delta = 0`, hay una sola raíz real repetida
 - si `delta > 0`, hay dos soluciones reales
 
-La forma mas sana de programarla es por pasos:
+La forma más sana de programarla es por pasos:
 
 ```text
 delta = b*b - 4*a*c
@@ -104,4 +104,4 @@ x1 = (-b + raiz_delta) / denominador
 x2 = (-b - raiz_delta) / denominador
 ```
 
-En `kata_025_bhaskara` ya aparece bien la idea de separar el discriminante y validar casos. En `kata_029_Formula_cuadratica` tambien separaste partes importantes como discriminante, raiz y denominador. Ese enfoque es bueno porque precisamente hace visible la formula y facilita detectar errores.
+En `kata_025_bhaskara` ya aparece bien la idea de separar el discriminante y validar casos. En `kata_029_Formula_cuadratica` también separaste partes importantes como discriminante, raíz y denominador. Ese enfoque es bueno porque precisamente hace visible la fórmula y facilita detectar errores.

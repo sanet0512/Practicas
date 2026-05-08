@@ -1,15 +1,15 @@
 # Kata 017 – Hipotenusa
 
 ## Contenido
-- Leer los dos catetos de un triangulo rectangulo.
-- Aplicar Pitagoras para obtener la hipotenusa.
+- Voy a leer los dos catetos de un triángulo rectángulo.
+- Voy a aplicar Pitágoras para obtener la hipotenusa.
 
 ## Checklist
-- Pedir el cateto opuesto.
-- Pedir el cateto adyacente.
-- Elevar ambos valores al cuadrado.
-- Sumar los cuadrados.
-- Sacar la raiz cuadrada y mostrarla.
+- Voy a pedir el cateto opuesto.
+- Voy a pedir el cateto adyacente.
+- Voy a elevar ambos valores al cuadrado.
+- Voy a sumar los cuadrados.
+- Voy a sacar la raíz cuadrada y mostrarla.
 
 ## Archivos esperados
 - `README.md`
@@ -17,6 +17,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Mostrar tambien la formula al usuario antes de pedir datos.
-- Evitar reutilizar las mismas variables despues de elevar al cuadrado.
-- Validar que los datos no sean negativos.
+- Voy a mostrar también la fórmula en pantalla antes de pedir datos.
+- Voy a evitar reutilizar las mismas variables después de elevar al cuadrado.
+- Voy a validar que los datos no sean negativos.

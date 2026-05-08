@@ -1,7 +1,7 @@
 # Notas
 
-Aqui lo importante es usar division entera y modulo para sacar el sobrante.
+Aquí lo importante es usar división entera y módulo para sacar el sobrante.
 
-Primero saco los anos completos, luego con el resto obtengo los meses y al final los dias.
+Primero saco los años completos, luego con el resto obtengo los meses y al final los días.
 
-Es un ejercicio util para practicar conversiones paso a paso.
+Es un ejercicio útil para practicar conversiones paso a paso.

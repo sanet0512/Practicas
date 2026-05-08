@@ -6,9 +6,9 @@
 F = (C * 9 / 5) + 32
 ```
 
-Esta formula convierte una temperatura de una escala a otra.
+Esta fórmula convierte una temperatura de una escala a otra.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `kata_007_celsius_a_fahrenheit`
 
@@ -19,16 +19,16 @@ proporcion = C * 9 / 5
 F = proporcion + 32
 ```
 
-## Metros a centimetros y milimetros
+## Metros a centímetros y milímetros
 
 ```text
 cm = metros * 100
 mm = metros * 1000
 ```
 
-Aqui no hay una sola formula, sino dos conversiones desde la misma unidad base.
+Aquí no hay una sola fórmula, sino dos conversiones desde la misma unidad base.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `kata_008_metros_a_cm_y_mm`
 
@@ -40,11 +40,11 @@ total_segundos = horas * 3600 + minutos * 60 + segundos
 
 La idea es convertir todo a una sola unidad antes de sumar.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `kata_015_tiempo_total_segundos`
 
-Aqui la separacion por pasos es muy recomendable:
+Aquí la separacion por pasos es muy recomendable:
 
 ```text
 segundos_horas = horas * 3600
@@ -52,7 +52,7 @@ segundos_minutos = minutos * 60
 total = segundos_horas + segundos_minutos + segundos
 ```
 
-Si algo sale raro, puedo revisar cada conversion por separado.
+Si algo sale raro, puedo revisar cada conversión por separado.
 
 ## Segundos a horas, minutos y segundos
 
@@ -63,15 +63,15 @@ minutos = resto / 60
 segundos = resto % 60
 ```
 
-Aqui no solo conviertes: tambien descompones una cantidad total en bloques y sobrantes.
+Aquí no solo convierto: también descompones una cantidad total en bloques y sobrantes.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `kata_023_conversion_tiempo`
 
-La fuerza de esta formula no esta en una sola expresion, sino en su secuencia de pasos.
+La fuerza de esta fórmula no está en una sola expresión, sino en su secuencia de pasos.
 
-## Dias a anos, meses y dias
+## Días a años, meses y días
 
 ```text
 anos = dias / 365
@@ -80,10 +80,10 @@ meses = resto / 30
 dias_finales = resto % 30
 ```
 
-Se usa un criterio simplificado: `1 ano = 365 dias` y `1 mes = 30 dias`.
+Uso un criterio simplificado: `1 año = 365 días` y `1 mes = 30 días`.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `kata_016_dias_a_anos_meses_dias`
 
-Este es un ejemplo muy claro de por que no conviene forzar todo en una sola linea. La formula real aqui es una descomposicion encadenada, y se entiende mejor precisamente porque esta separada.
+Este es un ejemplo muy claro de por qué no conviene forzar todo en una sola línea. La fórmula real aquí es una descomposicion encadenada, y se entiende mejor precisamente porque está separada.

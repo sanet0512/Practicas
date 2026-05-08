@@ -1,14 +1,14 @@
-# Kata 021 – Energia cinetica
+# Kata 021 – Energía cinética
 
 ## Contenido
-- Leer masa y velocidad.
-- Aplicar la formula de energia cinetica.
+- Voy a leer masa y velocidad.
+- Voy a aplicar la fórmula de energía cinética.
 
 ## Checklist
-- Pedir la masa del objeto.
-- Pedir la velocidad.
-- Calcular `Ec = (m * v^2) / 2`.
-- Mostrar el resultado final.
+- Voy a pedir la masa del objeto.
+- Voy a pedir la velocidad.
+- Voy a calcular `Ec = (m * v^2) / 2`.
+- Voy a mostrar el resultado final.
 
 ## Archivos esperados
 - `README.md`
@@ -16,6 +16,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Aclarar mejor las unidades usadas.
-- Validar que la masa no sea negativa.
-- Mostrar la formula como apoyo al usuario.
+- Voy a aclarar mejor las unidades usadas.
+- Voy a validar que la masa no sea negativa.
+- Voy a mostrar la fórmula como apoyo en pantalla.

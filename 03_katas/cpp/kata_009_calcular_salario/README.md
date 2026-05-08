@@ -1,14 +1,14 @@
 # Kata 009 – Calcular salario
 
 ## Contenido
-- Leer el pago por hora y la cantidad de horas trabajadas.
-- Multiplicar ambos datos para obtener el salario total.
+- Voy a leer el pago por hora y la cantidad de horas trabajadas.
+- Voy a multiplicar ambos datos para obtener el salario total.
 
 ## Checklist
-- Pedir el valor por hora.
-- Pedir las horas trabajadas.
-- Calcular el salario.
-- Mostrar el resultado en consola.
+- Voy a pedir el valor por hora.
+- Voy a pedir las horas trabajadas.
+- Voy a calcular el salario.
+- Voy a mostrar el resultado en consola.
 
 ## Archivos esperados
 - `README.md`
@@ -16,6 +16,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Permitir horas con decimales si hace falta.
-- Validar que no se ingresen valores negativos.
-- Mejorar los mensajes mostrados al usuario.
+- Voy a permitir horas con decimales si hace falta.
+- Voy a validar que no se ingresen valores negativos.
+- Voy a mejorar los mensajes mostrados en pantalla.

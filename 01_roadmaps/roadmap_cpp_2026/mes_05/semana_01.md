@@ -8,7 +8,7 @@
 
 ## Subniveles
 
-- direccion de memoria
+- dirección de memoria
 - alcance
 - duracion
 - stack vs heap

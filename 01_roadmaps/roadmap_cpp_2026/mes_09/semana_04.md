@@ -8,5 +8,5 @@
 
 - overhead de threads
 - tamano del trabajo
-- benchmarks basicos
+- benchmarks básicos
 - cierre ordenado de workers

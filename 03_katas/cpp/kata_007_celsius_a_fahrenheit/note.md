@@ -1,9 +1,9 @@
 # Notas
 
-Aqui solo tengo que aplicar bien la formula `(C * 9 / 5) + 32`.
+Aquí solo tengo que aplicar bien la fórmula `(C * 9 / 5) + 32`.
 
-Usar `double` me ayuda a no perder decimales en la conversion.
+Usar `double` me ayuda a no perder decimales en la conversión.
 
-Tambien puedo mejorar el mensaje de salida para que se vea mas limpio.
+También puedo mejorar el mensaje de salida para que se vea más limpio.
 
-Me sirve probar con valores negativos para comprobar que la conversion sigue teniendo sentido.
+Me sirve probar con valores negativos para comprobar que la conversión sigue teniendo sentido.

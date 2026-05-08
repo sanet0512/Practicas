@@ -1,4 +1,4 @@
-# Estudio vs Practica vs Proyecto
+# Estudio vs Práctica vs Proyecto
 
 ## Estudio
 
@@ -12,5 +12,5 @@
 
 ## Proyecto
 
-- Resuelve un objetivo concreto con estructura más seria.
+- Resuelve un objetivo concreto con estructura más sería.
 - Vive en `04_projects/`.

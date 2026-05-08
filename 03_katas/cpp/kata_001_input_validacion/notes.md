@@ -4,10 +4,10 @@
 
 - La variable `nombre` se usaba antes de declararse.
 - Habia un typo en `empty()`.
-- La validacion estaba invertida.
+- La validación estaba invertida.
 
 ## Mejora aplicada
 
-- Se saco la validacion a una funcion reutilizable.
+- Se saco la validación a una función reutilizable.
 - El nombre ahora se pide en bucle hasta recibir una cadena no vacia.
-- El programa ya compila y tiene una salida mas clara.
+- El programa ya compila y tiene una salida más clara.

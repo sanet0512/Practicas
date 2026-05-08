@@ -2,7 +2,7 @@
 
 ## Foco
 
-- tipos modernos pequenos
+- tipos modernos pequeños
 
 ## Subniveles
 

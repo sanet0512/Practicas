@@ -1,4 +1,4 @@
-# Mes 09. Concurrencia y paralelismo basico
+# Mes 09. Concurrencia y paralelismo básico
 
 ## Nivel
 
@@ -6,7 +6,7 @@
 
 ## Objetivo
 
-- Introducir threads, sincronizacion y criterio de paralelizacion.
+- Voy a introducir threads, sincronización y criterio de paralelización.
 
 ## Subdivision
 

@@ -1,16 +1,16 @@
 # Kata 028 – Volumen cilindro costo
 
 ## Contenido
-- Leer radio, altura y precio por unidad cubica.
-- Calcular el volumen de un cilindro y despues su costo total.
+- Voy a leer radio, altura y precio por unidad cúbica.
+- Voy a calcular el volumen de un cilindro y después su costo total.
 
 ## Checklist
-- Pedir el radio.
-- Pedir la altura.
-- Pedir el precio por unidad.
-- Calcular `V = pi * r^2 * h`.
-- Multiplicar el volumen por el precio.
-- Mostrar volumen y costo final.
+- Voy a pedir el radio.
+- Voy a pedir la altura.
+- Voy a pedir el precio por unidad.
+- Voy a calcular `V = pi * r^2 * h`.
+- Voy a multiplicar el volumen por el precio.
+- Voy a mostrar volumen y costo final.
 
 ## Archivos esperados
 - `README.md`
@@ -18,6 +18,6 @@
 - `note.md`
 
 ## Pasos siguientes
-- Usar una constante mas formal para `pi`.
-- Aclarar que unidad cubica se esta usando.
-- Validar que radio y altura sean mayores que cero.
+- Voy a usar una constante más formal para `pi`.
+- Voy a aclarar que unidad cúbica se está usando.
+- Voy a validar que radio y altura sean mayores que cero.

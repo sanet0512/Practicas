@@ -1,35 +1,35 @@
-# Geometria y medidas
+# Geometría y medidas
 
-## Area del rectangulo
+## Área del rectángulo
 
 ```text
 area = base * altura
 ```
 
-Esta formula mide la superficie de un rectangulo. La idea es simple: una dimension se multiplica por la otra.
+Esta fórmula mide la superficie de un rectángulo. La idea es simple: una dimension se multiplica por la otra.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `kata_000_legacy_basics`
 - `kata_014_area_total_figuras`
 
-En codigo conviene separarla asi cuando quieres revisar mejor el proceso:
+En código conviene separarla así cuando quiero revisar mejor el proceso:
 
 ```text
 area_rectangulo = base * altura
 ```
 
-Aqui no hace falta mucho mas, pero aun asi conviene separar bien los nombres de las variables para no mezclar base y altura de figuras distintas.
+Aquí no hace falta mucho más, pero aun así conviene separar bien los nombres de las variables para no mezclar base y altura de figuras distintas.
 
-## Area del triangulo
+## Área del triángulo
 
 ```text
 area = (base * altura) / 2
 ```
 
-La mitad aparece porque un triangulo con la misma base y altura ocupa la mitad del area de un rectangulo equivalente.
+La mitad aparece porque un triángulo con la misma base y altura ocupa la mitad del área de un rectángulo equivalente.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `Kata_002_Triangulo`
 - `kata_014_area_total_figuras`
@@ -40,38 +40,38 @@ producto = base * altura
 area_triangulo = producto / 2
 ```
 
-Esto sirve para ver si el error esta en la lectura de datos o en la ultima division.
+Esto sirve para ver si el error está en la lectura de datos o en la última división.
 
-## Area del circulo
+## Área del círculo
 
 ```text
 area = pi * r^2
 ```
 
-Esta formula usa el radio y la constante `pi`. El radio va al cuadrado porque estas midiendo superficie, no solo longitud.
+Esta fórmula usa el radio y la constante `pi`. El radio va al cuadrado porque estas midiendo superficie, no solo longitud.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `Kata_003_Circulo`
 
-Forma mas clara en codigo:
+Forma más clara en código:
 
 ```text
 radio_cuadrado = r * r
 area = pi * radio_cuadrado
 ```
 
-Aunque `pi * r * r` funciona, separar el cuadrado hace mas visible la idea matematica.
+Aunque `pi * r * r` funciona, separar el cuadrado hace más visible la idea matemática.
 
-## Perimetro del rectangulo
+## Perímetro del rectángulo
 
 ```text
 perimetro = 2 * (base + altura)
 ```
 
-El perimetro suma todos los lados. Como en un rectangulo hay dos bases y dos alturas, puedo expresarlo como dos veces la suma de ambas.
+El perímetro suma todos los lados. Como en un rectángulo hay dos bases y dos alturas, puedo expresarlo como dos veces la suma de ambas.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `kata_004_perimetro_rectangulo`
 
@@ -88,9 +88,9 @@ perimetro = 2 * suma_lados
 volumen = pi * r^2 * h
 ```
 
-El volumen del cilindro sale de tomar el area de la base circular y multiplicarla por la altura.
+El volumen del cilindro sale de tomar el área de la base circular y multiplicarla por la altura.
 
-En tus ejercicios se aplico en:
+Lo apliqué en:
 
 - `kata_028_volumen_cilindro_costo`
 
@@ -101,4 +101,4 @@ area_base = pi * r * r
 volumen = area_base * h
 ```
 
-Asi entiendes mejor que el volumen no aparece de la nada: sale de una base geometrica conocida y una altura.
+Así entiendes mejor que el volumen no aparece de la nada: sale de una base geometrica conocida y una altura.

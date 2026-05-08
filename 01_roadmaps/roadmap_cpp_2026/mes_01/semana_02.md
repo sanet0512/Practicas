@@ -22,7 +22,7 @@
 ### 2. Variables
 
 - declaracion
-- definicion
+- definición
 - inicializacion
 - reasignacion
 - `const`
@@ -35,9 +35,9 @@
 - asignacion
 - incremento y decremento
 
-## Practica
+## Práctica
 
-- mini calculadora de dos numeros
+- mini calculadora de dos números
 - comparador de edad
 - conversor de unidades
 

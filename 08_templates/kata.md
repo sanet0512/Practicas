@@ -10,7 +10,7 @@ Problema a resolver.
 
 ## Intento
 
-Qué hiciste primero y por qué.
+Qué hice primero y por qué.
 
 ## Errores
 

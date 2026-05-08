@@ -6,7 +6,7 @@
 
 ## Objetivo
 
-- Profesionalizar un proyecto para hacerlo mantenible y reproducible.
+- Voy a profesionalizar un proyecto para hacerlo mantenible y reproducible.
 
 ## Subdivision
 

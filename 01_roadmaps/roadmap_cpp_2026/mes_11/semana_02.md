@@ -7,7 +7,7 @@
 ## Subniveles
 
 - checkout
-- instalar dependencias
-- configurar build
+- Voy a instalar dependencias
+- Voy a configurar build
 - compilar
-- ejecutar tests
+- Voy a ejecutar tests

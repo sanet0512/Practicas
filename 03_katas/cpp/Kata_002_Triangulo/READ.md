@@ -1,14 +1,14 @@
-# Kata 002 Triangulo
+# Kata 002 Triángulo
 
 ## Contenido
 
-- `area_triangulo.cpp` : Ejercicio basico de entrada y calculo.
+- `area_triangulo.cpp` : Ejercicio básico de entrada y cálculo.
 
 ## Checklist
 
-- pedir datos altura y base.
-- calcular area_triangulo.
-- mostrar resultado
+- Voy a pedir base y altura.
+- Voy a calcular `area_triangulo`.
+- Voy a mostrar el resultado.
 
 ## Archivos esperados
 
@@ -18,4 +18,4 @@
 
 ## Pasos siguientes
 
-- Falta comprobación en bucle
+- Me falta añadir una comprobación en bucle.

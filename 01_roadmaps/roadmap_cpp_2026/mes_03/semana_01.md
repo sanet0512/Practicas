@@ -9,9 +9,9 @@
 
 - agrupar campos relacionados
 - inicializacion
-- ejemplos de entidad: producto, tarea, usuario
+- ejemplos de entidad: producto, tarea, cuenta
 
-## Practica
+## Práctica
 
 - definir `struct Product`
 - cargar y mostrar productos

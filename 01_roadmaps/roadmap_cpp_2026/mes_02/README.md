@@ -6,7 +6,7 @@
 
 ## Objetivo
 
-- Pasar de programas sueltos a logica con datos persistentes y codigo multiarchivo.
+- Voy a pasar de programas sueltos a lógica con datos persistentes y código multiarchivo.
 
 ## Subdivision
 
