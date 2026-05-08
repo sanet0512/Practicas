@@ -1,8 +1,8 @@
 # Trabajar con formulas en codigo
 
-Una formula matematica no deja de ser correcta por escribirla toda de una vez, pero en programacion casi siempre es mas seguro y mas claro desglosarla. Cuando separas una formula en pasos, puedes revisar cada parte por separado y encontrar mas rapido si el error esta en una multiplicacion, en una division, en una resta o en una raiz.
+Una formula matematica no deja de ser correcta por escribirla toda de una vez, pero en programacion casi siempre es mas seguro y mas claro desglosarla. Cuando separas una formula en pasos, puedo revisar cada parte por separado y encontrar mas rapido si el error esta en una multiplicacion, en una division, en una resta o en una raiz.
 
-Por ejemplo, en papel puedes escribir el area del triangulo asi:
+Por ejemplo, en papel puedo escribir el area del triangulo asi:
 
 ```text
 area = (base * altura) / 2
@@ -17,8 +17,8 @@ area = producto / 2
 
 El resultado es el mismo, pero la segunda forma tiene ventajas practicas:
 
-- te deja inspeccionar valores intermedios
-- te permite imprimir cada paso si algo falla
+- me deja inspeccionar valores intermedios
+- me permite imprimir cada paso si algo falla
 - reduce el riesgo de perderte en formulas largas
 - ayuda a detectar si el error viene de los datos o de la operacion
 

@@ -15,8 +15,7 @@ En tus ejercicios se aplico en:
 Aqui hay dos detalles importantes:
 
 - el tiempo no debe ser cero
-- si quieres decimales, no conviene hacer la division con enteros
-
+- 
 ## Densidad
 
 ```text

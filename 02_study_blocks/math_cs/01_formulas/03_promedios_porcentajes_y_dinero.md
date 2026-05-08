@@ -31,7 +31,7 @@ En tus ejercicios se aplico en:
 
 - `kata_006_promedio_tres_numeros`
 
-Aqui aparece una idea importante: si usas enteros, puedes perder decimales. Por eso a veces conviene separar y usar un tipo decimal:
+Aqui aparece una idea importante: si usas enteros, puedo perder decimales. Por eso a veces conviene separar y usar un tipo decimal:
 
 ```text
 suma = a + b + c

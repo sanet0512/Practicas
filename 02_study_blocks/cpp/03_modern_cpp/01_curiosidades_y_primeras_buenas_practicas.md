@@ -2,7 +2,6 @@
 
 ## `sqrt` no aparece por arte de magia
 
-Si quieres usar raiz cuadrada en C++, necesitas incluir la cabecera correcta:
 
 ```cpp
 #include <cmath>
@@ -14,14 +13,14 @@ Y luego usarla normalmente como:
 std::sqrt(valor)
 ```
 
-Esto ya te aparecio en:
+Esto ya me aparecio en:
 
 - `kata_017_hipotenusa`
 - `kata_019_distancia_dos_puntos`
 - `kata_025_bhaskara`
 - `kata_029_Formula_cuadratica`
 
-La curiosidad util aqui es que no basta con "saber la formula matematica". En C++ tambien tienes que saber de donde viene la herramienta. `sqrt` pertenece a la biblioteca matematica, por eso se trae con `<cmath>`.
+La curiosidad util aqui es que no basta con "saber la formula matematica". En C++ tambien tengo que saber de donde viene la herramienta. `sqrt` pertenece a la biblioteca matematica, por eso se trae con `<cmath>`.
 
 ## `pi` moderna: mejor `std::numbers::pi`
 
@@ -105,7 +104,7 @@ namespace {
 
 Eso sirve para dejar elementos limitados a ese archivo fuente. Es una forma limpia de decir: esta funcion es solo interna, no forma parte de una interfaz publica.
 
-Para tu nivel actual no hace falta abusar de esto, pero esta bien reconocerlo porque es una costumbre mas fina que simplemente dejar todo global.
+Para mi nivel actual no hace falta abusar de esto, pero esta bien reconocerlo porque es una costumbre mas fina que simplemente dejar todo global.
 
 ## `std::endl` funciona, pero `'\n'` no siempre es peor
 
@@ -144,7 +143,7 @@ std::cout << total << '\n';
 La ventaja es clara:
 
 - lees mejor el codigo
-- puedes imprimir valores intermedios
+- puedo imprimir valores intermedios
 - detectas errores mas rapido
 - dejas claro que significa cada paso
 
@@ -159,4 +158,4 @@ tiempo
 distancia
 ```
 
-Esto no es exactamente una "feature moderna", pero si una buena practica que vuelve tu codigo mas actual, mas mantenible y menos improvisado.
+Esto no es exactamente una "feature moderna", pero si una buena practica que vuelve mi codigo mas actual, mas mantenible y menos improvisado.

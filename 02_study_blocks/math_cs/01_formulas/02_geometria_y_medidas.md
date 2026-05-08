@@ -34,8 +34,7 @@ En tus ejercicios se aplico en:
 - `Kata_002_Triangulo`
 - `kata_014_area_total_figuras`
 
-Desglosarla ayuda si quieres comprobar el producto antes de dividir:
-
+Desglosarla ayuda 
 ```text
 producto = base * altura
 area_triangulo = producto / 2
@@ -70,7 +69,7 @@ Aunque `pi * r * r` funciona, separar el cuadrado hace mas visible la idea matem
 perimetro = 2 * (base + altura)
 ```
 
-El perimetro suma todos los lados. Como en un rectangulo hay dos bases y dos alturas, puedes expresarlo como dos veces la suma de ambas.
+El perimetro suma todos los lados. Como en un rectangulo hay dos bases y dos alturas, puedo expresarlo como dos veces la suma de ambas.
 
 En tus ejercicios se aplico en:
 
