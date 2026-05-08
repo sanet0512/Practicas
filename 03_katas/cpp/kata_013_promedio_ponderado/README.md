@@ -4,7 +4,7 @@
 
 ## Checklist
 
-Yo programa debe:
+tu programa debe:
 
 Pedir 3 notas
 Pedir el peso de cada nota
