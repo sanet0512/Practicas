@@ -21,4 +21,4 @@ Esta carpeta separa la teoria base que ya aparece en tus katas actuales. La idea
 
 ## Idea central
 
-Hasta ahora tu base no va de temas avanzados. Va de representar un problema con datos correctos, pedir entrada, aplicar una formula o una transformacion y devolver una salida entendible. Lo que cambia entre archivos es desde que angulo miras ese mismo proceso.
+Hasta ahora mi base no va de temas avanzados. Va de representar un problema con datos correctos, pedir entrada, aplicar una formula o una transformacion y devolver una salida entendible. Lo que cambia entre archivos es desde que angulo miras ese mismo proceso.

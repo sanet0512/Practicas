@@ -44,4 +44,4 @@
 
 ## Cierre semanal
 
-- puedes explicar que hace el compilador y que hace el linker
+- puedo explicar que hace el compilador y que hace el linker

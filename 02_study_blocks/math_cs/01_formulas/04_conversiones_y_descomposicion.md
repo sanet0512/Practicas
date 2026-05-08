@@ -52,7 +52,7 @@ segundos_minutos = minutos * 60
 total = segundos_horas + segundos_minutos + segundos
 ```
 
-Si algo sale raro, puedes revisar cada conversion por separado.
+Si algo sale raro, puedo revisar cada conversion por separado.
 
 ## Segundos a horas, minutos y segundos
 
